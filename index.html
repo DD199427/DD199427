@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aditya Prakash — Portfolio</title>
+  <meta name="description" content="Aditya Prakash — Data Scientist & ML Engineer portfolio." />
+  <meta property="og:title" content="Aditya Prakash — Portfolio" />
+  <meta property="og:description" content="Projects, skills, and contact info." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230ea5e9'/%3E%3Ctext x='50' y='62' text-anchor='middle' font-family='Arial' font-size='56' fill='white'%3EAP%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {{
+      --bg: #0b1020;
+      --panel: #0f172a;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --brand: #0ea5e9;
+      --brand-2: #22d3ee;
+      --radius: 18px;
+    }}
+    * {{ box-sizing: border-box; }}
+    html, body {{ margin:0; padding:0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif; }}
+    a {{ color: var(--brand); text-decoration: none; }}
+    a:hover {{ text-decoration: underline; }}
+    .wrap {{ max-width: 980px; margin: 0 auto; padding: 28px; }}
+    header {{ display: grid; gap: 14px; align-items: center; grid-template-columns: 84px 1fr; }}
+    .avatar {{ width: 84px; height: 84px; border-radius: 50%; background: linear-gradient(135deg, var(--brand), var(--brand-2)); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:28px; }}
+    h1 {{ margin:0; font-size: 30px; line-height:1.2; }}
+    .muted {{ color: var(--muted); }}
+    .pill {{ display:inline-block; padding: 6px 10px; border:1px solid var(--border); border-radius: 999px; margin-right: 8px; margin-bottom: 8px; background: rgba(255,255,255,0.02); }}
+    .grid {{ display:grid; gap:18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }}
+    .card {{ border:1px solid var(--border); background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); border-radius: var(--radius); padding:18px; }}
+    .card h3 {{ margin: 4px 0 6px; font-size: 20px; }}
+    .card .meta {{ font-size: 13px; color: var(--muted); }}
+    .btn {{ display:inline-block; padding:10px 14px; border-radius:12px; border:1px solid var(--border); background: #0b1228; }}
+    .btn.primary {{ background: linear-gradient(135deg, var(--brand), var(--brand-2)); color:#00131a; font-weight:700; border:none; }}
+    .section {{ margin-top: 28px; }}
+    footer {{ margin: 32px 0 12px; font-size: 13px; color: var(--muted); }}
+    .kbd {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background:#0b1328; border:1px solid var(--border); padding:2px 6px; border-radius:8px; }}
+    @media (prefers-reduced-motion: no-preference) {{
+      .float {{ animation: float 6s ease-in-out infinite; }}
+      @keyframes float {{ 0% {{ transform: translateY(0)} } 50% {{ transform: translateY(-6px)} } 100% {{ transform: translateY(0)} } }}
+    }}
+  </style>
+  <script type="application/ld+json">
+  {{
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Aditya Prakash",
+    "jobTitle":"Data Scientist",
+    "email":"mailto:aditya199427@gmail.com",
+    "sameAs":["https://github.com/DD199427","https://linkedin.com/in/"],
+    "url":"https://DD199427.github.io/"
+  }}
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar float" aria-hidden="true">AP</div>
+      <div>
+        <h1>Aditya Prakash</h1>
+        <div class="muted">Data Scientist &amp; ML Engineer — Salem, Tamil Nadu, India</div>
+        <div style="margin-top:8px;">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>About</h2>
+      <p>I design and deploy machine learning systems end-to-end — from data to production — with a focus on Computer Vision and time-series forecasting. I enjoy rapid prototyping and clear, reproducible ML.</p>
+      <div class="muted">Keywords: ML • MLOps • CV • Time Series • Python • R • Azure • FastAPI • Streamlit</div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <!-- Newer project -->
+        <article class="card">
+          <div class="meta">June 2025 · ML · Visualization</div>
+          <h3>Embedding Visualization App</h3>
+          <p>Interactive app to visualize word embeddings (GloVe) with dimensionality reduction and search; FastAPI backend serving vectors and Streamlit UI.</p>
+          <div>
+            <span class="pill">Streamlit</span>
+            <span class="pill">FastAPI</span>
+            <span class="pill">MLflow</span>
+          </div>
+          <p style="margin-top:10px;">
+            <a href="https://github.com/DD199427/Emebedding-Visualization-app" class="btn">Repo</a>
+            <a href="#" class="btn">Demo</a>
+          </p>
+        </article>
+
+        <!-- Older project -->
+        <article class="card">
+          <div class="meta">2020 · ML · Computer Vision</div>
+          <h3>Object Detection (CV)</h3>
+          <p>End-to-end object detection pipeline with dataset prep, training, and evaluation; includes inference scripts and export for deployment.</p>
+          <div>
+            <span class="pill">PyTorch</span>
+            <span class="pill">OpenCV</span>
+            <span class="pill">YOLO/Detectron</span>
+          </div>
+          <p style="margin-top:10px;">
+            <a href="https://github.com/DD199427/Object-Detection" class="btn">Repo</a>
+            <a href="#" class="btn">Demo</a>
+          </p>
+        </article>
+
+        <!-- Placeholder -->
+        <article class="card">
+          <div class="meta">2025-08-19 · ML</div>
+          <h3>Next Project</h3>
+          <p>Add a brief 1–2 sentence impact line. Keep stack and links below.</p>
+          <div>
+            <span class="pill">Tech</span>
+            <span class="pill">Stack</span>
+            <span class="pill">Goes Here</span>
+          </div>
+          <p style="margin-top:10px;">
+            <a href="#" class="btn">Repo</a>
+            <a href="#" class="btn">Demo</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Skills</h2>
+      <p>
+        <span class="pill">Python</span><span class="pill">R</span><span class="pill">PyTorch</span>
+        <span class="pill">scikit-learn</span><span class="pill">FastAPI</span><span class="pill">Azure</span>
+        <span class="pill">Databricks</span><span class="pill">SQL</span><span class="pill">Neo4j</span>
+        <span class="pill">Vector DB</span><span class="pill">MLflow</span>
+      </p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:aditya199427@gmail.com">aditya199427@gmail.com</a> · GitHub: <a href="https://github.com/DD199427">github.com/DD199427</a> · LinkedIn: <a href="https://linkedin.com/in/">linkedin.com/in/</a></p>
+    </section>
+
+    <footer>© 2025 Aditya Prakash · Built with a single HTML file. Edit this file to update content.</footer>
+  </div>
+</body>
+</html>
